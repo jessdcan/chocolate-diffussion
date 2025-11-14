@@ -5,10 +5,11 @@
 torch>=2.0.0
 torchvision>=0.15.0
 
-# Diffusion models
-diffusers==0.25.0
-transformers==4.36.0
-accelerate==0.25.0
+# Diffusion models (upgraded to be compatible with huggingface-hub 0.26+)
+diffusers>=0.30.0
+transformers>=4.40.0
+accelerate>=0.30.0
+huggingface-hub>=0.23.0
 
 # LoRA training
 peft==0.7.1
